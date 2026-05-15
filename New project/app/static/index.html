@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Indian Family Law Simplifier</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="workspace">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">LoRA-ready legal AI project</p>
+            <h1>Indian Family Law Document Simplifier</h1>
+          </div>
+          <span id="modeBadge" class="mode-badge">Checking model...</span>
+        </header>
+
+        <div class="layout">
+          <section class="panel document-panel" aria-label="Document input">
+            <div class="panel-header">
+              <h2>Document</h2>
+              <label class="upload-button">
+                Upload
+                <input id="fileInput" type="file" accept=".txt,.md,.pdf" />
+              </label>
+            </div>
+            <textarea id="documentText" spellcheck="true">IN THE FAMILY COURT AT NEW DELHI. Petition under Section 13B of the Hindu Marriage Act, 1955 for dissolution of marriage by mutual consent. The marriage between the petitioner wife and respondent husband was solemnized on 12/02/2018. The parties have been living separately since 10/06/2022 and have agreed that the minor child shall remain in the custody of the petitioner. The respondent shall pay Rs. 25,000 per month as maintenance.</textarea>
+            <button id="simplifyBtn" class="primary-button">Simplify document</button>
+          </section>
+
+          <section class="panel result-panel" aria-label="Simplified result">
+            <div class="panel-header">
+              <h2>Simplified Output</h2>
+            </div>
+            <div id="summary" class="summary"></div>
+            <div id="simplifiedText" class="output-block"></div>
+            <div id="entities" class="entity-grid"></div>
+          </section>
+        </div>
+
+        <section class="panel chat-panel" aria-label="Chatbot">
+          <div class="panel-header">
+            <h2>Chatbot</h2>
+          </div>
+          <div id="chatLog" class="chat-log"></div>
+          <form id="chatForm" class="chat-form">
+            <input id="questionInput" type="text" placeholder="Ask about maintenance, custody, divorce, dates, or court directions" />
+            <button class="primary-button" type="submit">Ask</button>
+          </form>
+        </section>
+      </section>
+    </main>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
